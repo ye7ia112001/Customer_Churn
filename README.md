@@ -1,10 +1,10 @@
-
 💔 Customer Churn Dashboard | Power BI
 📊 Overview
 
 This project features a comprehensive Power BI dashboard meticulously designed to monitor, analyze, and predict customer churn across a service-based enterprise. It integrates demographic, service usage, and financial data to provide actionable insights crucial for executive decision-making on retention strategies.
 
 The dashboard structure follows data visualization best practices, using a clear, intuitive design to highlight high-risk segments and root causes of attrition.
+
 🛠️ Project Goals & Technical Highlights
 Project Goals:
 
@@ -25,8 +25,6 @@ Technical Highlights:
         Lost Monthly Revenue: Aggregated monthly charges of churned customers, quantifying financial loss.
 
         Average Tenure (Churned): Calculated average time (in months) customers stay before churning (e.g., 22.4 months).
-
-        Retention Rate: Calculated actual retention rate (e.g., 85%) vs. target (90%).
 
 🔍 Key Insights & Analytical Report
 
@@ -55,3 +53,5 @@ The dashboard includes key visuals for diagnostics and segmentation:
     Retention Gauge: Direct performance measure against the set retention target.
 
     Demographic Heatmap: Visualizing churn correlation with Senior Citizen status and Gender.
+
+#PowerBI #DataAnalysis #CustomerChurn #DataVisualization #DAX #BusinessIntelligence
